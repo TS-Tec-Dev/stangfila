@@ -1688,5 +1688,15 @@
     "carga": "ENCERRADA",
     "descarga": "ENCERRADA",
     "observacao": ""
+  },
+  {
+    "data_hora": "2026-12-02T08:53:16.263996-03:00",
+    "data": "02/12/2026",
+    "hora": "08:53:16",
+    "funcionario": "ALISSON FRAITAY",
+    "acao": "REABRIU CARGA E DESCARGA",
+    "carga": "ABERTA",
+    "descarga": "ABERTA",
+    "observacao": ""
   }
 ]
