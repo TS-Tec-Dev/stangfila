@@ -1,11 +1,11 @@
 {
-  "carga_aberta": false,
-  "descarga_aberta": false,
+  "carga_aberta": true,
+  "descarga_aberta": true,
   "data_referencia": "2026-12-02",
-  "atualizado_em": "2026-12-02T08:53:08.478253-03:00",
+  "atualizado_em": "2026-12-02T08:53:12.595978-03:00",
   "atualizado_por": "ALISSON FRAITAY",
-  "carga_encerrada_por": "ALISSON FRAITAY",
-  "carga_encerrada_em": "2026-12-02T08:53:08.478253-03:00",
-  "descarga_encerrada_por": "ALISSON FRAITAY",
-  "descarga_encerrada_em": "2026-12-02T08:53:08.478253-03:00"
+  "carga_encerrada_por": null,
+  "carga_encerrada_em": null,
+  "descarga_encerrada_por": null,
+  "descarga_encerrada_em": null
 }
