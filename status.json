@@ -1,11 +1,11 @@
 {
-  "carga_aberta": true,
+  "carga_aberta": false,
   "descarga_aberta": true,
   "data_referencia": "2026-12-12",
-  "atualizado_em": "2026-12-12T14:14:04.098550-03:00",
-  "atualizado_por": "SISTEMA",
-  "carga_encerrada_por": null,
-  "carga_encerrada_em": null,
+  "atualizado_em": "2026-12-12T14:14:07.384683-03:00",
+  "atualizado_por": "ALISSON FRAITAY",
+  "carga_encerrada_por": "ALISSON FRAITAY",
+  "carga_encerrada_em": "2026-12-12T14:14:07.384683-03:00",
   "descarga_encerrada_por": null,
   "descarga_encerrada_em": null
 }
