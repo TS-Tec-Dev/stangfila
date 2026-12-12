@@ -1858,5 +1858,15 @@
     "carga": "ENCERRADA",
     "descarga": "ABERTA",
     "observacao": ""
+  },
+  {
+    "data_hora": "2026-12-12T14:14:15.124159-03:00",
+    "data": "12/12/2026",
+    "hora": "14:14:15",
+    "funcionario": "ALISSON FRAITAY",
+    "acao": "ENCERROU DESCARGA",
+    "carga": "ENCERRADA",
+    "descarga": "ENCERRADA",
+    "observacao": ""
   }
 ]
